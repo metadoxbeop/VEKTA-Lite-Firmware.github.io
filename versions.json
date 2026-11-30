@@ -1,0 +1,12 @@
+{
+  "releases": [
+    {
+      "version": "v2.0",
+      "title": "VEKTA Lite 2.0",
+      "file": "v2.0/VEKTA-Lite-v2.0-update.bin",
+      "size": 439520,
+      "sha256": "91f57747d37a16215780775fc08651fefe9860ebf44ece7440ef9fd1cf6cf7f0",
+      "notes": "- Settings from your computer: sidetone, console mode, noise reduction and microphone-only mode. The headset remembers them on a console or a Quest.\n- Firmware updates over USB without the BOOT button, in a few seconds, with your settings kept.\n- Microphone-only mode: the headset appears to the computer as a microphone without headphones.\n- Noise reduction fixed: a fault in it left hiss on speech in a noisy room. It can now also be switched off.\n- At power-on the headset says which settings are not at their default."
+    }
+  ]
+}
