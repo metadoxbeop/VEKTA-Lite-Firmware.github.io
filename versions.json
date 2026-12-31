@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "v2.1",
+      "title": "VEKTA Lite 2.1",
+      "file": "v2.1/VEKTA-Lite-v2.1-update.bin",
+      "size": 439728,
+      "sha256": "5f40a8c1429d9214e46d939db442c624288e722ef83270eb2ed7449d674e6594",
+      "notes": "- With noise reduction switched off, you still hear yourself in the headphones with noise reduction; only the recorded microphone signal is unprocessed.\n- After power-on the microphone is no longer completely silent until the first loud sound."
+    },
+    {
       "version": "v2.0",
       "title": "VEKTA Lite 2.0",
       "file": "v2.0/VEKTA-Lite-v2.0-update.bin",
