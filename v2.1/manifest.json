@@ -1,0 +1,16 @@
+{
+  "name": "VEKTA-Lite v2.1",
+  "version": "2.1",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "VEKTA-Lite-v2.1.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
